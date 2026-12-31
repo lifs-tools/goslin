@@ -59,7 +59,7 @@ The structural classification of lipids follows the shorthand notation recently 
 | Category (LM Category) | Glycerophospholipids (GP) | Lipid category
 | Class (LM Class) | Glycerophosphoethanolamine (PE) GP02 | Lipid class
 | Species (LM Subclass) | Phosphatidylethanolamine (32:1), PE 32:2;O3 | HG, FA summary, two double bond equivalents, three oxidations
-| Molecular species | PE 16:1_16:1;O3 | HG, two FAs, SN positions undetermined, two double bond equivalents, three oxidations
+| Molecular species | PE 16:1_16:1;O3 | HG, two FAs, SN positions undetermined, FAs of glycerolipids and glycerophospholipids in a fixed order (ethers first, then by the number of C-atoms and double bonds), two double bond equivalents, three oxidations
 | sn-Position | PE 16:1/16:1;O3 | HG, SN positions, here: for FA1 at sn1 and FA2 at sn2, two double bond equivalents, three oxidations
 | Structure defined | PE 16:1(6)/16:1;(OH)2;oxo | HG, SN positions, here: for FA1 at sn1 and FA2 at sn2, three oxidations and unspecified stereo configuration (6) on FA1
 | Full structure | PE 16:1(6Z)/16:1;5OH,8OH;3oxo | HG, SN positions, here: for FA1 at sn1 and FA2 at sn2, positions for oxidations and stereo configuration (6Z) on FA1
